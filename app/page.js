@@ -56,7 +56,7 @@ const CLIENT_CONFIG = {
   mapsDirectionUrl:
     "https://www.google.com/maps/dir/?api=1&destination=Bhawna%27s+cReation+Narsingh+Vihar+Mandore+Jodhpur&destination_place_id=ChIJGwI0k36TQTkRZryjqYI-ZpY",
   // 8 Quick Actions (4 upar: Call, WhatsApp, Save Contact, Directions | niche active social links)
-  instagramUrl: "",
+  instagramUrl: "https://www.instagram.com/bhawnascreation?fqnt=OGtwNTJoY2ZxZmZ2",
   facebookUrl: "",
   websiteUrl: "",
   googlePageUrl:
